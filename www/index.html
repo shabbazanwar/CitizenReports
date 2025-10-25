@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Citizen Reports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Citizen Reports</h1>
+  </header>
+
+  <main>
+    <!-- Incident Form -->
+    <section id="report-section">
+      <h2>Report an Incident</h2>
+      <form id="incidentForm">
+        <input type="text" id="title" placeholder="Incident Title" required>
+        <textarea id="description" placeholder="Describe what happened" required></textarea>
+
+        <label for="category">Category:</label>
+        <select id="category" required>
+          <option value="" disabled selected>Select Category</option>
+          <option>Accident</option>
+          <option>Fighting</option>
+          <option>Rioting</option>
+          <option>Fire</option>
+        </select>
+
+        <label for="photo">Attach Photo (optional):</label>
+        <input type="file" id="photo" accept="image/*">
+
+        <button type="submit">Submit Report</button>
+      </form>
+    </section>
+
+    <!-- Incident List -->
+    <section id="incidents-section">
+      <h2>All Reported Incidents</h2>
+
+      <!-- Optional category filter -->
+      <div id="filter-container">
+        <label for="filter">Filter by Category:</label>
+        <select id="filter">
+          <option value="All">All</option>
+          <option value="Accident">Accident</option>
+          <option value="Fighting">Fighting</option>
+          <option value="Rioting">Rioting</option>
+          <option value="Fire">Fire</option>
+        </select>
+      </div>
+
+      <div id="incidentList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Citizen Reports</p>
+  </footer>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
